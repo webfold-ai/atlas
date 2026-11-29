@@ -288,3 +288,13 @@ Apache License 2.0. See [LICENSE](LICENSE).
 
 </sub>
 </div>
+
+## Fork notice
+
+This repository is a fork of [tryatlas/atlas](https://github.com/tryatlas/atlas). The README above is upstream's and is unchanged. The licence is Apache-2.0 ([LICENSE](LICENSE)).
+
+What differs: nothing in the code at the time of writing. The default branch matches upstream. The product claims, download links and documentation above describe upstream's Atlas, not anything built or tested by Webfold AI.
+
+## Security contact
+
+See [SECURITY.md](SECURITY.md) if present. Otherwise report privately to upstream at tryatlas/atlas or to the owners of this fork. Do not open a public issue.
