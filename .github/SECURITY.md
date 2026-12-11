@@ -24,3 +24,13 @@ We acknowledge reports as soon as we can and prioritise confirmed issues. There 
 ## Supported versions
 
 Atlas is pre-1.0. Only the latest release is supported — update and confirm the issue still reproduces before reporting.
+
+## Webfold's fork
+
+This repository is Webfold's fork of `tryatlas/atlas`. Reports about the fork go
+to security@webfold.ai, the disclosure address on the trust page; the upstream
+address above remains for upstream Atlas.
+
+## Contact
+
+Security: security@webfold.ai. Privacy requests: privacy@webfold.ai.
